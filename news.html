@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>News & Events — Mariakani Municipality</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="img/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+<style>
+  .search-box{ position:relative; max-width:360px; }
+  .search-box input{ width:100%; padding:13px 16px 13px 42px; border:1px solid var(--gray-200); border-radius:999px; font-size:14px; }
+  .search-box i{ position:absolute; left:16px; top:50%; transform:translateY(-50%); color:var(--gray-500); }
+  .news-toolbar{ display:flex; justify-content:space-between; align-items:center; gap:20px; flex-wrap:wrap; margin-bottom:8px; }
+  .news-date{ font-family:var(--font-mono); font-size:12px; color:var(--gray-500); margin-bottom:8px; }
+</style>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+
+<div class="topbar">
+  <div class="container">
+    <div class="topbar-left"><span class="topbar-item"><i class="fa-solid fa-phone"></i> 0700509740</span></div>
+    <div class="topbar-right"><a href="contact.html">Emergency Contacts</a></div>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container nav-row">
+    <a href="index.html" class="brand"><img src="img/logo.png" alt="Mariakani Municipality official seal" class="brand-mark"><span class="brand-text"><b>Mariakani</b><span>Municipality · Kilifi County</span></span></a>
+    <ul class="main-nav">
+      <li><a href="index.html">Home</a></li>
+      <li>
+        <a href="about.html">About <i class="fa-solid fa-chevron-down" style="font-size:10px"></i></a>
+        <div class="mega">
+          <a href="about.html#structure"><i class="fa-solid fa-sitemap"></i><span><b>Municipal Structure</b><small>How the municipality is organised</small></span></a>
+          <a href="about.html#board-members"><i class="fa-solid fa-users"></i><span><b>Municipal Board Members</b><small>Meet the Board</small></span></a>
+          <a href="about.html#board-functions"><i class="fa-solid fa-gavel"></i><span><b>Municipal Board Functions</b><small>Powers & responsibilities</small></span></a>
+          <a href="about.html#management"><i class="fa-solid fa-user-tie"></i><span><b>Municipality Management</b><small>Manager & directorates</small></span></a>
+          <a href="about.html#departments"><i class="fa-solid fa-building"></i><span><b>Municipal Departments</b><small>Departmental contacts</small></span></a>
+        </div>
+      </li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="smart-municipality.html">Smart Municipality</a></li>
+      <li>
+        <a href="downloads.html">Downloads <i class="fa-solid fa-chevron-down" style="font-size:10px"></i></a>
+        <div class="mega" style="width:640px">
+          <a href="downloads.html#board-affairs"><i class="fa-solid fa-gavel"></i><span><b>Board Affairs Documents</b><small>Minutes & board resolutions</small></span></a>
+          <a href="downloads.html#budget"><i class="fa-solid fa-coins"></i><span><b>Budget Documents</b><small>Approved budgets</small></span></a>
+          <a href="downloads.html#plans"><i class="fa-solid fa-map"></i><span><b>Development Plans</b><small>CIDP & strategic plans</small></span></a>
+          <a href="downloads.html#financial"><i class="fa-solid fa-file-invoice-dollar"></i><span><b>Financial Reports</b><small>Quarterly & annual reports</small></span></a>
+          <a href="downloads.html#legal"><i class="fa-solid fa-scale-balanced"></i><span><b>Legal Documents</b><small>Policies & the Citizen Charter</small></span></a>
+          <a href="downloads.html#participation"><i class="fa-solid fa-people-group"></i><span><b>Public Participation Resources</b><small>Notices & survey tools</small></span></a>
+          <a href="downloads.html#newsletters"><i class="fa-solid fa-envelope-open-text"></i><span><b>Newsletters</b><small>Municipal newsletter archive</small></span></a>
+        </div>
+      </li>
+      <li class="active"><a href="news.html">News</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-tools">
+      <button class="icon-btn" data-dark-toggle aria-label="Toggle dark mode"><i class="fa-solid fa-moon"></i></button>
+      <button class="icon-btn nav-toggle" data-drawer-open aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-drawer">
+  <div class="drawer-overlay" data-drawer-close></div>
+  <div class="drawer-panel">
+    <button class="icon-btn drawer-close" data-drawer-close aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+    <nav style="margin-top:20px">
+      <a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a>
+      <a href="projects.html">Projects</a><a href="smart-municipality.html">Smart Municipality</a>
+      <a href="downloads.html">Downloads</a><a href="news.html">News & Events</a><a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</div>
+
+<main id="main">
+
+<section class="page-hero">
+  <div class="container">
+    <div class="eyebrow">Newsroom</div>
+    <h1>News, notices & public participation</h1>
+    <div class="breadcrumb"><a href="index.html">Home</a> <i class="fa-solid fa-chevron-right" style="font-size:10px"></i> <span>News & Events</span></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="news-toolbar">
+      <div class="filter-row" data-filter-group=".news-card" style="margin-bottom:0">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="announcement">Announcements</button>
+        <button class="filter-btn" data-filter="project">Projects</button>
+        <button class="filter-btn" data-filter="notice">Public Notices</button>
+        <button class="filter-btn" data-filter="tender">Tenders</button>
+        <button class="filter-btn" data-filter="event">Events</button>
+      </div>
+      <div class="search-box">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" placeholder="Search news…" data-search-input=".news-card">
+      </div>
+    </div>
+
+    <div class="grid grid-3" style="margin-top:32px">
+
+      <div class="card news-card reveal" data-category="tender">
+        <span class="pill">Tender Notice</span>
+        <div class="news-date">Published 20 Jul 2026</div>
+        <h3>Request for proposals: solid waste transfer station</h3>
+        <p>The municipality invites eligible contractors to bid for construction of a new transfer station in the industrial area. Closes 15 August 2026.</p>
+        <a href="#" class="card-link">Read notice <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+
+      <div class="card news-card reveal reveal-delay-1" data-category="notice">
+        <div class="news-card-media"><img src="img/gallery/forum-09-thumb.jpg" alt="Attendees reviewing the draft spatial plan boundary maps at a public forum"></div>
+        <span class="pill">Public Participation</span>
+        <div class="news-date">Published 15 Jul 2026</div>
+        <h3>Draft Spatial Plan 2026–2036 open for comment</h3>
+        <p>Residents and businesses can review and submit feedback on the draft municipal spatial plan before 30 August 2026.</p>
+        <a href="#" class="card-link">Read notice <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+
+      <div class="card news-card reveal reveal-delay-2" data-category="announcement">
+        <span class="pill">Announcement</span>
+        <div class="news-date">Published 10 Jul 2026</div>
+        <h3>New market stalls allocation begins next month</h3>
+        <p>Registered traders will be notified of stall allocation dates ahead of the market upgrade handover.</p>
+        <a href="#" class="card-link">Read notice <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+
+      <div class="card news-card reveal" data-category="project">
+        <span class="pill">Project Update</span>
+        <div class="news-date">Published 3 Jul 2026</div>
+        <h3>Mwache Road Junction officially handed over</h3>
+        <p>The upgraded junction is now fully operational, cutting average peak-hour delays by an estimated 40%.</p>
+        <a href="#" class="card-link">Read notice <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+
+      <div class="card news-card reveal reveal-delay-1" data-category="event">
+        <div class="news-card-media"><img src="img/gallery/forum-06-thumb.jpg" alt="Residents attending a ward public participation forum"></div>
+        <span class="pill">Event</span>
+        <div class="news-date">27 Aug 2026 · 10:00 AM</div>
+        <h3>Ward public participation forum — Central Ward</h3>
+        <p>Residents are invited to discuss the 2026/27 budget priorities at the Central Ward social hall.</p>
+        <a href="#" class="card-link">Add to calendar <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+
+      <div class="card news-card reveal reveal-delay-2" data-category="notice">
+        <span class="pill">Public Notice</span>
+        <div class="news-date">Published 28 Jun 2026</div>
+        <h3>Temporary road closure — Mwache Road resurfacing</h3>
+        <p>Mwache Road will be closed to through traffic between 5–12 August 2026 for resurfacing works.</p>
+        <a href="#" class="card-link">Read notice <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+
+      <div class="card news-card reveal" data-category="tender">
+        <span class="pill">Tender Notice</span>
+        <div class="news-date">Published 22 Jun 2026</div>
+        <h3>Supply of solar street lighting units — Phase II</h3>
+        <p>Suppliers are invited to submit proposals for 60 solar street lighting units across three wards.</p>
+        <a href="#" class="card-link">Read notice <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+
+      <div class="card news-card reveal reveal-delay-1" data-category="announcement">
+        <span class="pill">Announcement</span>
+        <div class="news-date">Published 15 Jun 2026</div>
+        <h3>e-Services portal now accepts land rates payments</h3>
+        <p>Residents can now pay land rates and download receipts directly through the municipal e-services portal.</p>
+        <a href="contact.html" class="card-link">Open e-Services <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+
+      <div class="card news-card reveal reveal-delay-2" data-category="event">
+        <span class="pill">Event</span>
+        <div class="news-date">5 Sep 2026 · 9:00 AM</div>
+        <h3>Tree-planting drive — Municipal Public Gardens site</h3>
+        <p>Join municipal staff and volunteers to plant 500 indigenous trees ahead of the public gardens groundbreaking.</p>
+        <a href="#" class="card-link">Register to attend <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="section-tight" style="background:var(--bg-muted)">
+  <div class="container">
+    <div class="card reveal" style="display:flex; align-items:center; justify-content:space-between; gap:24px; flex-wrap:wrap;">
+      <div><h3 style="margin-bottom:4px">Never miss a notice</h3><p style="margin:0">Tender notices, public participation dates and municipal news, by email.</p></div>
+      <form data-stub-form style="display:flex; gap:10px; flex-wrap:wrap;">
+        <input type="email" required placeholder="you@example.com" style="padding:13px 16px;border:1px solid var(--gray-200);border-radius:10px;min-width:220px">
+        <button class="btn btn-primary" type="submit">Subscribe</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="divider-route" aria-hidden="true"><svg viewBox="0 0 1200 40" preserveAspectRatio="none" width="100%" height="100%"><line x1="0" y1="20" x2="1200" y2="20" stroke="rgba(255,255,255,.12)" stroke-width="2" stroke-dasharray="8 8"/></svg></div>
+  <div class="container footer-top">
+    <div><div class="brand" style="margin-bottom:16px"><img src="img/logo.png" alt="Mariakani Municipality official seal" class="brand-mark"><span class="brand-text"><b style="color:#fff">Mariakani</b><span>Municipality · Kilifi County</span></span></div></div>
+    <div><h4>Quick Links</h4><ul><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="projects.html">Projects</a></li></ul></div>
+    <div><h4>Categories</h4><ul><li><a href="#">Tenders</a></li><li><a href="#">Public Notices</a></li><li><a href="#">Events</a></li></ul></div>
+    <div><h4>Emergency Contacts</h4><ul><li>Ambulance: 0700509740</li><li>Fire: 0700509740</li><li>Police: 999 / 112</li></ul></div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 Mariakani Municipality. All Rights Reserved.</span>
+    <div class="footer-legal">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms and Conditions</a>
+      <a href="#">Accessibility Statement</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <p class="impx-copyright">Designed with &#10084;&#65039; by <a target="_blank" href="tel:+254700509740">Fresh Levels</a></p>
+  </div>
+</footer>
+
+<div class="floating-stack">
+  <button class="fab fab-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+  <a class="fab fab-whatsapp" href="https://wa.me/254700509740" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

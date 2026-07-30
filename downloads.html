@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Downloads — Mariakani Municipality</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="img/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+<style>
+  .doc-card{ background:var(--paper); border:1px solid var(--gray-200); border-radius:var(--radius-md); padding:22px; display:flex; gap:16px; transition:box-shadow .3s, transform .3s, border-color .3s; }
+  .doc-card:hover{ transform:translateY(-4px); box-shadow:var(--shadow-md); border-color:transparent; }
+  .doc-icon{ width:52px;height:52px;border-radius:12px; background:var(--blue-100); color:var(--blue-700); display:flex; align-items:center; justify-content:center; font-size:20px; flex-shrink:0; }
+  html.dark .doc-icon{ background:rgba(255,255,255,.06); color:var(--gold-300); }
+  .doc-meta{ display:flex; gap:14px; font-size:12px; color:var(--gray-500); margin-top:8px; font-family:var(--font-mono); flex-wrap:wrap; }
+  .doc-actions{ display:flex; gap:10px; margin-top:14px; }
+  .doc-actions a{ font-size:12.5px; font-weight:700; display:inline-flex; align-items:center; gap:5px; }
+  .doc-actions .view{ color:var(--gray-700); }
+  .doc-actions .view:hover{ color:var(--blue-600); }
+  .doc-actions .down{ color:var(--blue-600); }
+  .doc-actions .down:hover{ color:var(--blue-700); }
+  .search-box{ position:relative; max-width:360px; }
+  .search-box input{ width:100%; padding:13px 16px 13px 42px; border:1px solid var(--gray-200); border-radius:999px; font-size:14px; }
+  .search-box i{ position:absolute; left:16px; top:50%; transform:translateY(-50%); color:var(--gray-500); }
+  .cat-heading{ display:flex; align-items:center; gap:12px; margin:52px 0 22px; }
+  .cat-heading:first-of-type{ margin-top:0; }
+  .cat-heading i{ color:var(--emerald-600, var(--emerald-500)); font-size:18px; }
+  .cat-heading h2{ font-size:20px; margin:0; }
+  .cat-count{ font-family:var(--font-mono); font-size:12px; color:var(--gray-500); background:var(--bg-muted); padding:4px 10px; border-radius:99px; }
+</style>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+
+<div class="topbar">
+  <div class="container">
+    <div class="topbar-left"><span class="topbar-item"><i class="fa-solid fa-phone"></i> 0700509740</span></div>
+    <div class="topbar-right"><a href="contact.html">Emergency Contacts</a></div>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container nav-row">
+    <a href="index.html" class="brand">
+      <img src="img/logo.png" alt="Mariakani Municipality official seal" class="brand-mark">
+      <span class="brand-text"><b>Mariakani</b><span>Municipality · Kilifi County</span></span>
+    </a>
+    <ul class="main-nav">
+      <li><a href="index.html">Home</a></li>
+      <li>
+        <a href="about.html">About <i class="fa-solid fa-chevron-down" style="font-size:10px"></i></a>
+        <div class="mega">
+          <a href="about.html#structure"><i class="fa-solid fa-sitemap"></i><span><b>Municipal Structure</b><small>How the municipality is organised</small></span></a>
+          <a href="about.html#board-members"><i class="fa-solid fa-users"></i><span><b>Municipal Board Members</b><small>Meet the Board</small></span></a>
+          <a href="about.html#board-functions"><i class="fa-solid fa-gavel"></i><span><b>Municipal Board Functions</b><small>Powers & responsibilities</small></span></a>
+          <a href="about.html#management"><i class="fa-solid fa-user-tie"></i><span><b>Municipality Management</b><small>Manager & directorates</small></span></a>
+          <a href="about.html#departments"><i class="fa-solid fa-building"></i><span><b>Municipal Departments</b><small>Departmental contacts</small></span></a>
+        </div>
+      </li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="smart-municipality.html">Smart Municipality</a></li>
+      <li class="active">
+        <a href="downloads.html">Downloads <i class="fa-solid fa-chevron-down" style="font-size:10px"></i></a>
+        <div class="mega" style="width:640px">
+          <a href="downloads.html#board-affairs"><i class="fa-solid fa-gavel"></i><span><b>Board Affairs Documents</b><small>Minutes & board resolutions</small></span></a>
+          <a href="downloads.html#budget"><i class="fa-solid fa-coins"></i><span><b>Budget Documents</b><small>Approved budgets</small></span></a>
+          <a href="downloads.html#plans"><i class="fa-solid fa-map"></i><span><b>Development Plans</b><small>CIDP & strategic plans</small></span></a>
+          <a href="downloads.html#financial"><i class="fa-solid fa-file-invoice-dollar"></i><span><b>Financial Reports</b><small>Quarterly & annual reports</small></span></a>
+          <a href="downloads.html#legal"><i class="fa-solid fa-scale-balanced"></i><span><b>Legal Documents</b><small>Policies & the Citizen Charter</small></span></a>
+          <a href="downloads.html#participation"><i class="fa-solid fa-people-group"></i><span><b>Public Participation Resources</b><small>Notices & survey tools</small></span></a>
+          <a href="downloads.html#newsletters"><i class="fa-solid fa-envelope-open-text"></i><span><b>Newsletters</b><small>Municipal newsletter archive</small></span></a>
+        </div>
+      </li>
+      <li><a href="news.html">News</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-tools">
+      <button class="icon-btn" data-dark-toggle aria-label="Toggle dark mode"><i class="fa-solid fa-moon"></i></button>
+      <button class="icon-btn nav-toggle" data-drawer-open aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-drawer">
+  <div class="drawer-overlay" data-drawer-close></div>
+  <div class="drawer-panel">
+    <button class="icon-btn drawer-close" data-drawer-close aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+    <nav style="margin-top:20px">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="smart-municipality.html">Smart Municipality</a>
+      <a href="downloads.html">Downloads</a>
+      <a href="news.html">News & Events</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</div>
+
+<main id="main">
+
+<section class="page-hero">
+  <div class="container">
+    <div class="eyebrow">Document library</div>
+    <h1>Downloads</h1>
+    <p style="color:#B7CBD8; max-width:560px; margin-top:14px">Plans, reports and policies published by Mariakani Municipality — open, searchable and free to download.</p>
+    <div class="breadcrumb"><a href="index.html">Home</a> <i class="fa-solid fa-chevron-right" style="font-size:10px"></i> <span>Downloads</span></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="news-toolbar" style="display:flex; justify-content:space-between; align-items:center; gap:20px; flex-wrap:wrap; margin-bottom:8px;">
+      <div class="filter-row" data-filter-group=".doc-card" style="margin-bottom:0">
+        <button class="filter-btn active" data-filter="all">All Documents</button>
+        <button class="filter-btn" data-filter="board-affairs">Board Affairs</button>
+        <button class="filter-btn" data-filter="budget">Budget Documents</button>
+        <button class="filter-btn" data-filter="plans">Development Plans</button>
+        <button class="filter-btn" data-filter="financial">Financial Reports</button>
+        <button class="filter-btn" data-filter="urban">Urban Plans</button>
+        <button class="filter-btn" data-filter="tender">Tender Documents</button>
+        <button class="filter-btn" data-filter="legal">Legal Documents</button>
+        <button class="filter-btn" data-filter="participation">Public Participation</button>
+        <button class="filter-btn" data-filter="newsletters">Newsletters</button>
+      </div>
+      <div class="search-box">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" placeholder="Search documents…" data-search-input=".doc-card">
+      </div>
+    </div>
+
+    <!-- Board Affairs Documents -->
+    <div class="cat-heading reveal" id="board-affairs"><i class="fa-solid fa-gavel"></i><h2>Board Affairs Documents</h2><span class="cat-count">2 documents</span></div>
+    <div class="grid grid-2">
+      <div class="doc-card reveal" data-category="board-affairs">
+        <div class="doc-icon"><i class="fa-solid fa-file-pdf"></i></div>
+        <div>
+          <h3 style="font-size:15.5px; margin-bottom:2px">Municipal Board Minutes — Q2 2026</h3>
+          <p style="font-size:13px; margin:0">Minutes of ordinary Board meetings held April–June 2026.</p>
+          <div class="doc-meta"><span><i class="fa-solid fa-weight-hanging"></i> 1.3 MB</span><span><i class="fa-solid fa-calendar"></i> Published Jul 2026</span></div>
+          <div class="doc-actions"><a href="#" class="view"><i class="fa-solid fa-eye"></i> Preview</a><a href="#" class="down"><i class="fa-solid fa-download"></i> Download</a></div>
+        </div>
+      </div>
+      <div class="doc-card reveal reveal-delay-1" data-category="board-affairs">
+        <div class="doc-icon"><i class="fa-solid fa-file-pdf"></i></div>
+        <div>
+          <h3 style="font-size:15.5px; margin-bottom:2px">Board Resolution — Market Upgrade Contract Award</h3>
+          <p style="font-size:13px; margin:0">Resolution approving the contractor award for the Municipal Market Upgrade project.</p>
+          <div class="doc-meta"><span><i class="fa-solid fa-weight-hanging"></i> 410 KB</span><span><i class="fa-solid fa-calendar"></i> Published 2025</span></div>
+          <div class="doc-actions"><a href="#" class="view"><i class="fa-solid fa-eye"></i> Preview</a><a href="#" class="down"><i class="fa-solid fa-download"></i> Download</a></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Budget Documents -->
+    <div class="cat-heading reveal" id="budget"><i class="fa-solid fa-coins"></i><h2>Budget Documents</h2><span class="cat-count">2 documents</span></div>
+    <div class="grid grid-2">
+      <div class="doc-card reveal" data-category="budget">
+        <div class="doc-icon"><i class="fa-solid fa-file-pdf"></i></div>
+        <div>
+          <h3 style="font-size:15.5px; margin-bottom:2px">Approved Budget FY 2025/26</h3>
+          <p style="font-size:13px; margin:0">Revenue and expenditure estimates approved by the Municipal Board.</p>
+          <div class="doc-meta"><span><i class="fa-solid fa-weight-hanging"></i> 3.2 MB</span><span><i class="fa-solid fa-calendar"></i> Published Jul 2025</span></div>
+          <div class="doc-actions"><a href="#" class="view"><i class="fa-solid fa-eye"></i> Preview</a><a href="#" class="down"><i class="fa-solid fa-download"></i> Download</a></div>
+        </div>
+      </div>
+      <div class="doc-card reveal reveal-delay-1" data-category="budget">
+        <div class="doc-icon"><i class="fa-solid fa-file-pdf"></i></div>
+        <div>
+          <h3 style="font-size:15.5px; margin-bottom:2px">Draft Budget Estimates FY 2026/27</h3>
+          <p style="font-size:13px; margin:0">Proposed revenue and expenditure estimates, open for Board review.</p>
+          <div class="doc-meta"><span><i class="fa-solid fa-weight-hanging"></i> 2.9 MB</span><span><i class="fa-solid fa-calendar"></i> Published Jun 2026</span></div>
+          <div class="doc-actions"><a href="#" class="view"><i class="fa-solid fa-eye"></i> Preview</a><a href="#" class="down"><i class="fa-solid fa-download"></i> Download</a></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Development & Strategic Plans -->
+    <div class="cat-heading reveal" id="plans"><i class="fa-solid fa-map"></i><h2>Development & Strategic Plans</h2><span class="cat-count">3 documents</span></div>
+    <div class="grid grid-2">
+      <div class="doc-card reveal" data-category="plans">
+        <div class="doc-icon"><i class="fa-solid fa-file-pdf"></i></div>
+        <div>
+          <h3 style="font-size:15.5px; margin-bottom:2px">County Integrated Development Plan (CIDP) 2023–2027</h3>
+          <p style="font-size:13px; margin:0">Kilifi County's development framework, with Mariakani Municipality priority projects.</p>
+          <div class="doc-meta"><span><i class="fa-solid fa-weight-hanging"></i> 4.8 MB</span><span><i class="fa-solid fa-calendar"></i> Published 2023</span></div>
+          <div class="doc-actions"><a href="#" class="view"><i class="fa-solid fa-eye"></i> Preview</a><a href="#" class="down"><i class="fa-solid fa-download"></i> Download</a></div>
+        </div>
+      </div>
+      <div class="doc-card reveal reveal-delay-1" data-category="plans">
+        <div class="doc-icon"><i class="fa-solid fa-file-pdf"></i></div>
+        <div>
+          <h3 style="font-size:15.5px; margin-bottom:2px">Mariakani Municipality Strategic Plan 2024–2029</h3>
+          <p style="font-size:13px; margin:0">Five-year strategic priorities, goals and performance indicators.</p>
+          <div class="doc-meta"><span><i class="fa-solid fa-weight-hanging"></i> 2.1 MB</span><span><i class="fa-solid fa-calendar"></i> Published 2024</span></div>
+          <div class="doc-actions"><a href="#" class="view"><i class="fa-solid fa-eye"></i> Preview</a><a href="#" class="down"><i class="fa-solid fa-download"></i> Download</a></div>
+        </div>
+      </div>
+      <div class="doc-card reveal reveal-delay-2" data-category="plans">
+        <div class="doc-icon"><i class="fa-solid fa-file-pdf"></i></div>
+        <div>
+          <h3 style="font-size:15.5px; margin-bottom:2px">Annual Development Plan 2026/27</h3>
+          <p style="font-size:13px; margin:0">Costed list of capital projects planned for the coming financial year.</p>
+          <div class="doc-meta"><span><i class="fa-solid fa-weight-hanging"></i> 1.4 MB</span><span><i class="fa-solid fa-calendar"></i> Published Jun 2026</span></div>
+          <div class="doc-actions"><a href="#" class="view"><i class="fa-solid fa-eye"></i> Preview</a><a href="#" class="down"><i class="fa-solid fa-download"></i> Download</a></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Financial Reports -->
+    <div class="cat-heading reveal" id="financial"><i class="fa-solid fa-file-invoice-dollar"></i><h2>Financial Reports</h2><span class="cat-count">2 documents</span></div>
+    <div class="grid grid-2">
+      <div class="doc-card reveal" data-category="financial">
+        <div class="doc-icon"><i class="fa-solid fa-file-pdf"></i></div>
+        <div>
+          <h3 style="font-size:15.5px; margin-bottom:2px">Quarterly Budget Implementation Report — Q4 2025/26</h3>
+          <p style="font-size:13px; margin:0">Actual spend against budget for the final quarter of the financial year.</p>
+          <div class="doc-meta"><span><i class="fa-solid fa-weight-hanging"></i> 980 KB</span><span><i class="fa-solid fa-calendar"></i> Published Jun 2026</span></div>
+          <div class="doc-actions"><a href="#" class="view"><i class="fa-solid fa-eye"></i> Preview</a><a href="#" class="down"><i class="fa-solid fa-download"></i> Download</a></div>
+        </div>
+      </div>
+      <div class="doc-card reveal reveal-delay-1" data-category="financial">
+        <div class="doc-icon"><i class="fa-solid fa-file-pdf"></i></div>
+        <div>
+          <h3 style="font-size:15.5px; margin-bottom:2px">Annual Financial Statements FY 2024/25</h3>
+          <p style="font-size:13px; margin:0">Audited financial statements for the last full financial year.</p>
+          <div class="doc-meta"><span><i class="fa-solid fa-weight-hanging"></i> 2.4 MB</span><span><i class="fa-solid fa-calendar"></i> Published Nov 2025</span></div>
+          <div class="doc-actions"><a href="#" class="view"><i class="fa-solid fa-eye"></i> Preview</a><a href="#" class="down"><i class="fa-solid fa-download"></i> Download</a></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Urban Plans -->
+    <div class="cat-heading reveal" id="urban"><i class="fa-solid fa-city"></i><h2>Urban Plans</h2><span class="cat-count">2 documents</span></div>
+    <div class="grid grid-2">
+      <div class="doc-card reveal" data-category="urban">
+        <div class="doc-icon"><i class="fa-solid fa-file-pdf"></i></div>
+        <div>
+          <h3 style="font-size:15.5px; margin-bottom:2px">Draft Spatial Plan 2026–2036</h3>
+          <p style="font-size:13px; margin:0">Zoning, land use and growth areas — open for public comment.</p>
+          <div class="doc-meta"><span><i class="fa-solid fa-weight-hanging"></i> 6.5 MB</span><span><i class="fa-solid fa-calendar"></i> Published Jul 2026</span></div>
+          <div class="doc-actions"><a href="#" class="view"><i class="fa-solid fa-eye"></i> Preview</a><a href="#" class="down"><i class="fa-solid fa-download"></i> Download</a></div>
+        </div>
+      </div>
+      <div class="doc-card reveal reveal-delay-1" data-category="urban">
+        <div class="doc-icon"><i class="fa-solid fa-file-pdf"></i></div>
+        <div>
+          <h3 style="font-size:15.5px; margin-bottom:2px">Municipal Zoning Map (Central Business District)</h3>
+          <p style="font-size:13px; margin:0">Current land-use zoning for the CBD and surrounding wards.</p>
+          <div class="doc-meta"><span><i class="fa-solid fa-weight-hanging"></i> 5.1 MB</span><span><i class="fa-solid fa-calendar"></i> Published 2024</span></div>
+          <div class="doc-actions"><a href="#" class="view"><i class="fa-solid fa-eye"></i> Preview</a><a href="#" class="down"><i class="fa-solid fa-download"></i> Download</a></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tender Documents -->
+    <div class="cat-heading reveal" id="tender"><i class="fa-solid fa-file-contract"></i><h2>Tender Documents</h2><span class="cat-count">2 documents</span></div>
+    <div class="grid grid-2">
+      <div class="doc-card reveal" data-category="tender">
+        <div class="doc-icon"><i class="fa-solid fa-file-pdf"></i></div>
+        <div>
+          <h3 style="font-size:15.5px; margin-bottom:2px">Tender: Solid Waste Transfer Station Construction</h3>
+          <p style="font-size:13px; margin:0">Full bid document and terms of reference. Closes 15 August 2026.</p>
+          <div class="doc-meta"><span><i class="fa-solid fa-weight-hanging"></i> 2.7 MB</span><span><i class="fa-solid fa-calendar"></i> Published Jul 2026</span></div>
+          <div class="doc-actions"><a href="#" class="view"><i class="fa-solid fa-eye"></i> Preview</a><a href="#" class="down"><i class="fa-solid fa-download"></i> Download</a></div>
+        </div>
+      </div>
+      <div class="doc-card reveal reveal-delay-1" data-category="tender">
+        <div class="doc-icon"><i class="fa-solid fa-file-pdf"></i></div>
+        <div>
+          <h3 style="font-size:15.5px; margin-bottom:2px">Tender: Solar Street Lighting Supply — Phase II</h3>
+          <p style="font-size:13px; margin:0">Specification and bid submission requirements for 60 solar units.</p>
+          <div class="doc-meta"><span><i class="fa-solid fa-weight-hanging"></i> 1.6 MB</span><span><i class="fa-solid fa-calendar"></i> Published Jun 2026</span></div>
+          <div class="doc-actions"><a href="#" class="view"><i class="fa-solid fa-eye"></i> Preview</a><a href="#" class="down"><i class="fa-solid fa-download"></i> Download</a></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Legal Documents -->
+    <div class="cat-heading reveal" id="legal"><i class="fa-solid fa-scale-balanced"></i><h2>Legal Documents</h2><span class="cat-count">3 documents</span></div>
+    <div class="grid grid-2">
+      <div class="doc-card reveal" data-category="legal">
+        <div class="doc-icon"><i class="fa-solid fa-file-pdf"></i></div>
+        <div>
+          <h3 style="font-size:15.5px; margin-bottom:2px">Citizen Charter</h3>
+          <p style="font-size:13px; margin:0">Service standards residents can expect from every municipal department.</p>
+          <div class="doc-meta"><span><i class="fa-solid fa-weight-hanging"></i> 620 KB</span><span><i class="fa-solid fa-calendar"></i> Published 2025</span></div>
+          <div class="doc-actions"><a href="#" class="view"><i class="fa-solid fa-eye"></i> Preview</a><a href="#" class="down"><i class="fa-solid fa-download"></i> Download</a></div>
+        </div>
+      </div>
+      <div class="doc-card reveal reveal-delay-1" data-category="legal">
+        <div class="doc-icon"><i class="fa-solid fa-file-pdf"></i></div>
+        <div>
+          <h3 style="font-size:15.5px; margin-bottom:2px">Solid Waste Management Policy</h3>
+          <p style="font-size:13px; margin:0">Rules and standards for collection, transfer and disposal within the municipality.</p>
+          <div class="doc-meta"><span><i class="fa-solid fa-weight-hanging"></i> 1.1 MB</span><span><i class="fa-solid fa-calendar"></i> Published 2024</span></div>
+          <div class="doc-actions"><a href="#" class="view"><i class="fa-solid fa-eye"></i> Preview</a><a href="#" class="down"><i class="fa-solid fa-download"></i> Download</a></div>
+        </div>
+      </div>
+      <div class="doc-card reveal reveal-delay-2" data-category="legal">
+        <div class="doc-icon"><i class="fa-solid fa-file-pdf"></i></div>
+        <div>
+          <h3 style="font-size:15.5px; margin-bottom:2px">Investment Guide 2026</h3>
+          <p style="font-size:13px; margin:0">Land, incentives and step-by-step process for investors setting up in Mariakani.</p>
+          <div class="doc-meta"><span><i class="fa-solid fa-weight-hanging"></i> 3.9 MB</span><span><i class="fa-solid fa-calendar"></i> Published 2026</span></div>
+          <div class="doc-actions"><a href="#" class="view"><i class="fa-solid fa-eye"></i> Preview</a><a href="#" class="down"><i class="fa-solid fa-download"></i> Download</a></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Public Participation Resources -->
+    <div class="cat-heading reveal" id="participation"><i class="fa-solid fa-people-group"></i><h2>Public Participation Resources</h2><span class="cat-count">2 documents</span></div>
+    <div class="grid grid-2">
+      <div class="doc-card reveal" data-category="participation">
+        <div class="doc-icon"><i class="fa-solid fa-file-pdf"></i></div>
+        <div>
+          <h3 style="font-size:15.5px; margin-bottom:2px">Public Participation Guidelines</h3>
+          <p style="font-size:13px; margin:0">How residents can engage with Board meetings, budget forums and plan reviews.</p>
+          <div class="doc-meta"><span><i class="fa-solid fa-weight-hanging"></i> 540 KB</span><span><i class="fa-solid fa-calendar"></i> Published 2025</span></div>
+          <div class="doc-actions"><a href="#" class="view"><i class="fa-solid fa-eye"></i> Preview</a><a href="#" class="down"><i class="fa-solid fa-download"></i> Download</a></div>
+        </div>
+      </div>
+      <div class="doc-card reveal reveal-delay-1" data-category="participation">
+        <div class="doc-icon"><i class="fa-solid fa-file-pdf"></i></div>
+        <div>
+          <h3 style="font-size:15.5px; margin-bottom:2px">Spatial Plan Comment Submission Form</h3>
+          <p style="font-size:13px; margin:0">Downloadable form for submitting written comments on the Draft Spatial Plan 2026–2036.</p>
+          <div class="doc-meta"><span><i class="fa-solid fa-weight-hanging"></i> 190 KB</span><span><i class="fa-solid fa-calendar"></i> Published Jul 2026</span></div>
+          <div class="doc-actions"><a href="#" class="view"><i class="fa-solid fa-eye"></i> Preview</a><a href="#" class="down"><i class="fa-solid fa-download"></i> Download</a></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Newsletters -->
+    <div class="cat-heading reveal" id="newsletters"><i class="fa-solid fa-envelope-open-text"></i><h2>Newsletters</h2><span class="cat-count">2 documents</span></div>
+    <div class="grid grid-2">
+      <div class="doc-card reveal" data-category="newsletters">
+        <div class="doc-icon"><i class="fa-solid fa-file-pdf"></i></div>
+        <div>
+          <h3 style="font-size:15.5px; margin-bottom:2px">Mariakani Municipality Newsletter — Q2 2026</h3>
+          <p style="font-size:13px; margin:0">Quarterly round-up of projects, tenders and public participation dates.</p>
+          <div class="doc-meta"><span><i class="fa-solid fa-weight-hanging"></i> 1.9 MB</span><span><i class="fa-solid fa-calendar"></i> Published Jul 2026</span></div>
+          <div class="doc-actions"><a href="#" class="view"><i class="fa-solid fa-eye"></i> Preview</a><a href="#" class="down"><i class="fa-solid fa-download"></i> Download</a></div>
+        </div>
+      </div>
+      <div class="doc-card reveal reveal-delay-1" data-category="newsletters">
+        <div class="doc-icon"><i class="fa-solid fa-file-pdf"></i></div>
+        <div>
+          <h3 style="font-size:15.5px; margin-bottom:2px">Mariakani Municipality Newsletter — Q1 2026</h3>
+          <p style="font-size:13px; margin:0">Highlights from the first quarter, including the Mwache Junction handover.</p>
+          <div class="doc-meta"><span><i class="fa-solid fa-weight-hanging"></i> 1.7 MB</span><span><i class="fa-solid fa-calendar"></i> Published Apr 2026</span></div>
+          <div class="doc-actions"><a href="#" class="view"><i class="fa-solid fa-eye"></i> Preview</a><a href="#" class="down"><i class="fa-solid fa-download"></i> Download</a></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="divider-route" aria-hidden="true"><svg viewBox="0 0 1200 40" preserveAspectRatio="none" width="100%" height="100%"><line x1="0" y1="20" x2="1200" y2="20" stroke="rgba(255,255,255,.12)" stroke-width="2" stroke-dasharray="8 8"/></svg></div>
+  <div class="container footer-top">
+    <div>
+      <div class="brand" style="margin-bottom:16px">
+        <img src="img/logo.png" alt="Mariakani Municipality official seal" class="brand-mark">
+        <span class="brand-text"><b style="color:#fff">Mariakani</b><span>Municipality · Kilifi County</span></span>
+      </div>
+      <p style="color:#9FB0AC; font-size:14px; max-width:280px;">The official website of Mariakani Municipality — serving residents, businesses and investors along the Mombasa–Nairobi corridor.</p>
+    </div>
+    <div><h4>Quick Links</h4><ul><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="projects.html">Projects</a></li></ul></div>
+    <div><h4>Downloads</h4><ul><li><a href="downloads.html">CIDP 2023–2027</a></li><li><a href="downloads.html">Approved Budget</a></li><li><a href="downloads.html">Investment Guide</a></li></ul></div>
+    <div><h4>Emergency Contacts</h4><ul><li>Ambulance: 0700509740</li><li>Fire: 0700509740</li><li>Police: 999 / 112</li></ul></div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 Mariakani Municipality. All Rights Reserved.</span>
+    <div class="footer-legal">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms and Conditions</a>
+      <a href="#">Accessibility Statement</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <p class="impx-copyright">Designed with &#10084;&#65039; by <a target="_blank" href="tel:+254700509740">Fresh Levels</a></p>
+  </div>
+</footer>
+
+<div class="floating-stack">
+  <button class="fab fab-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+  <a class="fab fab-whatsapp" href="https://wa.me/254700509740" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

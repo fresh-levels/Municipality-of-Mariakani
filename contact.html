@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Contact & e-Services — Mariakani Municipality</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="img/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+<style>
+  .map-frame{ border-radius:var(--radius-lg); overflow:hidden; border:1px solid var(--gray-200); height:340px; }
+  .map-frame iframe{ width:100%; height:100%; border:0; filter:grayscale(.15) contrast(1.05); }
+  .form-field{ margin-bottom:16px; }
+  .form-field label{ display:block; font-size:13px; font-weight:700; margin-bottom:6px; }
+  .form-field input, .form-field select, .form-field textarea{
+    width:100%; padding:12px 14px; border:1px solid var(--gray-200); border-radius:10px; font-family:inherit; font-size:14px; background:var(--paper); color:var(--ink);
+  }
+  .eservice-row{ display:flex; align-items:center; gap:14px; padding:16px; border:1px solid var(--gray-200); border-radius:12px; margin-bottom:12px; transition:.2s; }
+  .eservice-row:hover{ border-color:var(--blue-600); background:var(--blue-100); }
+  html.dark .eservice-row:hover{ background:rgba(255,255,255,.05); }
+  .eservice-row i{ width:38px;height:38px;border-radius:10px;background:var(--emerald-100); color:var(--emerald-700); display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+</style>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+
+<div class="topbar">
+  <div class="container">
+    <div class="topbar-left"><span class="topbar-item"><i class="fa-solid fa-phone"></i> 0700509740</span></div>
+    <div class="topbar-right"><a href="contact.html">Emergency Contacts</a></div>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container nav-row">
+    <a href="index.html" class="brand"><img src="img/logo.png" alt="Mariakani Municipality official seal" class="brand-mark"><span class="brand-text"><b>Mariakani</b><span>Municipality · Kilifi County</span></span></a>
+    <ul class="main-nav">
+      <li><a href="index.html">Home</a></li>
+      <li>
+        <a href="about.html">About <i class="fa-solid fa-chevron-down" style="font-size:10px"></i></a>
+        <div class="mega">
+          <a href="about.html#structure"><i class="fa-solid fa-sitemap"></i><span><b>Municipal Structure</b><small>How the municipality is organised</small></span></a>
+          <a href="about.html#board-members"><i class="fa-solid fa-users"></i><span><b>Municipal Board Members</b><small>Meet the Board</small></span></a>
+          <a href="about.html#board-functions"><i class="fa-solid fa-gavel"></i><span><b>Municipal Board Functions</b><small>Powers & responsibilities</small></span></a>
+          <a href="about.html#management"><i class="fa-solid fa-user-tie"></i><span><b>Municipality Management</b><small>Manager & directorates</small></span></a>
+          <a href="about.html#departments"><i class="fa-solid fa-building"></i><span><b>Municipal Departments</b><small>Departmental contacts</small></span></a>
+        </div>
+      </li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="smart-municipality.html">Smart Municipality</a></li>
+      <li>
+        <a href="downloads.html">Downloads <i class="fa-solid fa-chevron-down" style="font-size:10px"></i></a>
+        <div class="mega" style="width:640px">
+          <a href="downloads.html#board-affairs"><i class="fa-solid fa-gavel"></i><span><b>Board Affairs Documents</b><small>Minutes & board resolutions</small></span></a>
+          <a href="downloads.html#budget"><i class="fa-solid fa-coins"></i><span><b>Budget Documents</b><small>Approved budgets</small></span></a>
+          <a href="downloads.html#plans"><i class="fa-solid fa-map"></i><span><b>Development Plans</b><small>CIDP & strategic plans</small></span></a>
+          <a href="downloads.html#financial"><i class="fa-solid fa-file-invoice-dollar"></i><span><b>Financial Reports</b><small>Quarterly & annual reports</small></span></a>
+          <a href="downloads.html#legal"><i class="fa-solid fa-scale-balanced"></i><span><b>Legal Documents</b><small>Policies & the Citizen Charter</small></span></a>
+          <a href="downloads.html#participation"><i class="fa-solid fa-people-group"></i><span><b>Public Participation Resources</b><small>Notices & survey tools</small></span></a>
+          <a href="downloads.html#newsletters"><i class="fa-solid fa-envelope-open-text"></i><span><b>Newsletters</b><small>Municipal newsletter archive</small></span></a>
+        </div>
+      </li>
+      <li><a href="news.html">News</a></li>
+      <li class="active"><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-tools">
+      <button class="icon-btn" data-dark-toggle aria-label="Toggle dark mode"><i class="fa-solid fa-moon"></i></button>
+      <button class="icon-btn nav-toggle" data-drawer-open aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-drawer">
+  <div class="drawer-overlay" data-drawer-close></div>
+  <div class="drawer-panel">
+    <button class="icon-btn drawer-close" data-drawer-close aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+    <nav style="margin-top:20px">
+      <a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a>
+      <a href="projects.html">Projects</a><a href="smart-municipality.html">Smart Municipality</a>
+      <a href="downloads.html">Downloads</a><a href="news.html">News & Events</a><a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</div>
+
+<main id="main">
+
+<section class="page-hero">
+  <div class="container">
+    <div class="eyebrow">Get in touch</div>
+    <h1>Contact & e-Services</h1>
+    <div class="breadcrumb"><a href="index.html">Home</a> <i class="fa-solid fa-chevron-right" style="font-size:10px"></i> <span>Contact</span></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="grid grid-4">
+      <div class="card reveal"><div class="card-icon"><i class="fa-solid fa-location-dot"></i></div><h3>Visit us</h3><p>Municipal Offices, Mariakani Town Centre, Kilifi County</p></div>
+      <div class="card reveal reveal-delay-1"><div class="card-icon"><i class="fa-solid fa-phone"></i></div><h3>Call us</h3><p>0700509740<br>Mon–Fri, 8:00–17:00</p></div>
+      <div class="card reveal reveal-delay-2"><div class="card-icon"><i class="fa-solid fa-envelope"></i></div><h3>Email us</h3><p>info@mariakanimunicipality.go.ke</p></div>
+      <div class="card reveal reveal-delay-3"><div class="card-icon"><i class="fa-solid fa-triangle-exclamation"></i></div><h3>Emergencies</h3><p>Ambulance 0700509740 · Fire 0700509740 · Police 999</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background:var(--bg-muted)">
+  <div class="container split">
+    <div class="reveal">
+      <div class="eyebrow">Find us</div>
+      <h2>Municipal Offices</h2>
+      <p>Our main offices are in Mariakani Town Centre, a short walk from the SGR station and the central market.</p>
+      <div class="map-frame">
+        <iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=Mariakani,Kenya&output=embed" title="Map of Mariakani Municipality"></iframe>
+      </div>
+    </div>
+    <div class="reveal reveal-delay-1">
+      <div class="eyebrow">Departments</div>
+      <h2>Reach the right office</h2>
+      <div class="grid grid-2" style="gap:14px">
+        <div class="card" style="padding:20px"><h3 style="font-size:14.5px">Urban Planning</h3><p style="font-size:13px">planning@mariakanimunicipality.go.ke</p></div>
+        <div class="card" style="padding:20px"><h3 style="font-size:14.5px">Engineering & Works</h3><p style="font-size:13px">works@mariakanimunicipality.go.ke</p></div>
+        <div class="card" style="padding:20px"><h3 style="font-size:14.5px">Finance & Revenue</h3><p style="font-size:13px">finance@mariakanimunicipality.go.ke</p></div>
+        <div class="card" style="padding:20px"><h3 style="font-size:14.5px">Waste & Environment</h3><p style="font-size:13px">environment@mariakanimunicipality.go.ke</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="eservices">
+  <div class="container split">
+    <div class="reveal">
+      <div class="eyebrow">e-Services</div>
+      <h2>Do it online</h2>
+      <p>Apply, pay and track municipal services without visiting the office.</p>
+      <div class="eservice-row"><i class="fa-solid fa-file-signature"></i><div><h3 style="font-size:14.5px;margin:0">Business Permits</h3><p style="font-size:13px;margin:0">Apply for or renew a single business permit</p></div></div>
+      <div class="eservice-row"><i class="fa-solid fa-house"></i><div><h3 style="font-size:14.5px;margin:0">Land Rates</h3><p style="font-size:13px;margin:0">Check balances and pay land rates online</p></div></div>
+      <div class="eservice-row"><i class="fa-solid fa-drafting-compass"></i><div><h3 style="font-size:14.5px;margin:0">Building Approvals</h3><p style="font-size:13px;margin:0">Submit plans for development approval</p></div></div>
+      <div class="eservice-row"><i class="fa-solid fa-square-parking"></i><div><h3 style="font-size:14.5px;margin:0">Parking</h3><p style="font-size:13px;margin:0">Pay for municipal parking zones</p></div></div>
+      <div class="eservice-row"><i class="fa-solid fa-magnifying-glass-location"></i><div><h3 style="font-size:14.5px;margin:0">Track an Application</h3><p style="font-size:13px;margin:0">Check the status of a submitted application</p></div></div>
+      <p style="margin-top:18px; font-size:13.5px;"><i class="fa-solid fa-circle-info" style="color:var(--blue-600)"></i>&nbsp; For services shared with the county, use <a href="#" style="color:var(--blue-600); font-weight:700;">Kilifi County e-Services</a>.</p>
+    </div>
+    <div class="reveal reveal-delay-1">
+      <div class="card" style="padding:32px">
+        <div class="eyebrow">Feedback form</div>
+        <h3>Tell us what's on your mind</h3>
+        <form data-stub-form>
+          <div class="form-field"><label for="f-name">Full name</label><input id="f-name" required type="text" placeholder="Jane Wanjiru"></div>
+          <div class="form-field"><label for="f-email">Email</label><input id="f-email" required type="email" placeholder="you@example.com"></div>
+          <div class="form-field"><label for="f-dept">Department</label>
+            <select id="f-dept"><option>General enquiry</option><option>Urban Planning</option><option>Engineering & Works</option><option>Finance & Revenue</option><option>Waste & Environment</option></select>
+          </div>
+          <div class="form-field"><label for="f-msg">Message</label><textarea id="f-msg" rows="4" required placeholder="How can we help?"></textarea></div>
+          <button class="btn btn-primary btn-block" type="submit">Send message</button>
+          <p data-form-note style="display:none; margin-top:12px; font-size:13px; color:var(--emerald-700)"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="divider-route" aria-hidden="true"><svg viewBox="0 0 1200 40" preserveAspectRatio="none" width="100%" height="100%"><line x1="0" y1="20" x2="1200" y2="20" stroke="rgba(255,255,255,.12)" stroke-width="2" stroke-dasharray="8 8"/></svg></div>
+  <div class="container footer-top">
+    <div><div class="brand" style="margin-bottom:16px"><img src="img/logo.png" alt="Mariakani Municipality official seal" class="brand-mark"><span class="brand-text"><b style="color:#fff">Mariakani</b><span>Municipality · Kilifi County</span></span></div></div>
+    <div><h4>Quick Links</h4><ul><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="projects.html">Projects</a></li></ul></div>
+    <div><h4>Departments</h4><ul><li><a href="#">Urban Planning</a></li><li><a href="#">Engineering</a></li><li><a href="#">Finance</a></li></ul></div>
+    <div><h4>Emergency Contacts</h4><ul><li>Ambulance: 0700509740</li><li>Fire: 0700509740</li><li>Police: 999 / 112</li></ul></div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 Mariakani Municipality. All Rights Reserved.</span>
+    <div class="footer-legal">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms and Conditions</a>
+      <a href="#">Accessibility Statement</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <p class="impx-copyright">Designed with &#10084;&#65039; by <a target="_blank" href="tel:+254700509740">Fresh Levels</a></p>
+  </div>
+</footer>
+
+<div class="floating-stack">
+  <button class="fab fab-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+  <a class="fab fab-whatsapp" href="https://wa.me/254700509740" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
