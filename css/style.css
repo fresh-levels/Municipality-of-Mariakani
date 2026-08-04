@@ -372,6 +372,22 @@ html.dark .dash-num{ color:var(--gold-300); }
 .impx-copyright a{ color:var(--gold-300); font-weight:700; }
 .impx-copyright a:hover{ color:#fff; text-decoration:underline; }
 
+/* ---- Functions of the Municipality ---- */
+.func-grid{ display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+@media (max-width:760px){ .func-grid{ grid-template-columns:1fr; } }
+.func-item{
+  display:flex; gap:18px; padding:22px; background:var(--paper); border:1px solid var(--gray-200);
+  border-radius:var(--radius-md); transition:box-shadow .3s, transform .3s, border-color .3s;
+}
+.func-item:hover{ transform:translateY(-4px); box-shadow:var(--shadow-md); border-color:transparent; }
+.func-num{
+  flex-shrink:0; width:44px;height:44px;border-radius:12px; background:var(--blue-100); color:var(--blue-700);
+  display:flex; align-items:center; justify-content:center; font-family:var(--font-mono); font-weight:700; font-size:15px;
+}
+html.dark .func-num{ background:rgba(255,255,255,.06); color:var(--gold-300); }
+.func-item h3{ font-size:15.5px; margin-bottom:4px; }
+.func-item p{ font-size:13.5px; margin:0; }
+
 .newsletter-input-row{ display:flex; gap:0; margin-top:14px; max-width:340px; }
 .newsletter-input-row input{
   flex:1; border:1px solid rgba(255,255,255,.18); background:rgba(255,255,255,.06); color:#fff;
